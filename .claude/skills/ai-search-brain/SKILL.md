@@ -1,6 +1,6 @@
 ---
 name: ai-search-brain
-description: Use when someone says "start the AI search brain", "start the AI search brain for {company}", "set up our AEO strategy", "run the AI search brain", "what's next for {company}", "where are we on {company}", "check my connectors", or opens this repo for the first time and asks where to begin. The entry point: sets up the company once, checks which tools are connected, runs the eight parts in order with the user, and keeps the rhythm (AI answers read every day, one decision every week).
+description: Use when someone says "start the AI search brain", "start the AI search brain for {company}", "set up our AEO strategy", "run the AI search brain", "what's next for {company}", "where are we on {company}", "check my connectors", or opens this repo for the first time and asks where to begin. The entry point. It sets up the company once, checks which tools are connected, runs the eight parts in order with the user, and keeps the rhythm (AI answers read every day, one decision every week).
 ---
 
 # AI search brain (start here)
