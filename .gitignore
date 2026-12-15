@@ -1,0 +1,15 @@
+# Your own data: filled sheets, answer logs, exports. Never commit it.
+work/
+exports/
+
+# Your keys
+.mcp.json
+.env
+.env.*
+!.env.example
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
