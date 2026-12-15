@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="AEO strategy: the AI search brain to win your category, open-sourced">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#25170F"/>
+    <stop offset="0.38" stop-color="#3A2620"/>
+    <stop offset="0.74" stop-color="#8A5E43"/>
+    <stop offset="0.98" stop-color="#3A2620"/>
+    <stop offset="1" stop-color="#25170F"/>
+  </linearGradient>
+  <linearGradient id="flute" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#000" stop-opacity="0.22"/>
+    <stop offset="0.45" stop-color="#fff" stop-opacity="0.06"/>
+    <stop offset="0.6" stop-color="#fff" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.22"/>
+  </linearGradient>
+  <pattern id="flutes" width="18" height="640" patternUnits="userSpaceOnUse">
+    <rect width="18" height="640" fill="url(#flute)"/>
+  </pattern>
+  <linearGradient id="vshade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1E1411" stop-opacity="0.35"/>
+    <stop offset="0.5" stop-color="#1E1411" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#1E1411" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="640" fill="#3A2620"/>
+<rect width="1280" height="640" fill="url(#g)"/>
+<rect width="1280" height="640" fill="url(#flutes)"/>
+<rect width="1280" height="640" fill="url(#vshade)"/>
+<rect width="1280" height="640" fill="rgb(30,20,17)" fill-opacity="0.22"/>
+<svg x="64" y="52" width="20.2" height="30" viewBox="384 232 564 838"><g fill="#FAF5E4"><path d="M577.37,901.72c34.76,34.27,80.68,52.85,128.65,61.27,31.71,5.57,62.830,4.6,94.05-2.87l46.24-14.67c9.4-2.98,20.56,1.07,23.63,10.39,2.72,8.25-1.63,16.63-8.3,22-27.73,22.280-83.4,30.29-119.91,31.66-32.04,1.2-63.16-2.79-94.09-11.11-43.810-11.77-85.7-36.3-115.56-70.52-23.25-26.64-39.94-57.27-47.92-92.07s-8.74-68.72-2.26-103.02c7.2-38.07,24.2-72.630,47.67-103.2,20.88-27.19,46.62-49.23,75.57-67.41,36.51-22.92,76.37-36.89,119.32-41.72,34.36-3.87,68.47-.75,101.87,8.16,23.26,6.2,43.45,17.82,60.75,34.32,26.41,25.19,48.51,62.02,55.16,97.87,1.29,6.96-.94,13.79-5.470,18.23s-11.03,7.48-18.07,5.1-13.08-8.37-16.66-15.2c-7.39-14.08-14.21-27.52-23.37-40.66-22.81-32.76-57.39-54.62-97.15-60.67-76-11.57-152.81,24.62-203.5,80.27-16.54,18.16-29.39,37.47-39.42,59.8-10.31,22.97-13.35,47.09-12.82,72.35.96,46.23,18.64,89.22,51.59,121.71Z"/>
+<path d="M474.42,903.71c3.93,7.77.42,17.52-5.59,22.68-6.52,5.59-16.2,6.36-23.82,1.33-18.06-11.92-33.07-50.44-40.75-73.1-9.91-29.25-15.22-59.54-16.31-90.52-.74-20.97.99-40.24,4.52-60.79,7.12-41.42,23.22-80.04,47.1-114.77,30.25-44,70.88-80.33,118.78-104.11,6.98-3.47,14.03-6.06,21.64-7.54,10.91-2.12,22.35,4.48,24.44,15.46,1.65,8.67-2.9,17.43-9.99,22l-15.93,10.26c-23.52,15.15-46.45,30.68-66,50.82-57.52,59.25-84.83,134.57-76.04,217.15,3.27,30.73,11.88,59.59,25.78,87.07l12.17,24.06Z"/>
+<path d="M609.89,408.4c-56.99,18.91-107.19,50.19-148.44,92.93-4.4,4.56-9.43,8.24-15.35,9.46-7.95,1.64-14.55-2.54-17.14-9.78-2.67-7.46-.47-14.62,3.64-21.51,8.56-14.34,19.46-26.54,31.55-38.44,51.2-50.4,123.46-83.02,193.44-98.37,35.64-7.81,70.88-11.84,107.36-12.55,25.76-.5,50.4,1.51,75.4,6.44,11.02,2.17,21.02,5.71,30.27,11.73,9.65,6.28,14.33,18.22,9.48,28.94-6.93,15.31-29.38,13.41-47.19,11.78-77.78-7.15-147.81-5.58-223.030,19.38Z"/>
+<path d="M547.68,330.97c-6.86,3.44-12.31,6.76-18.98,8.59-7.06,1.94-14.4-.34-18.44-5.450-4.27-5.4-5.22-13.05-1.51-19.55,4.86-8.52,11.96-15.9,20.05-21.74l20.32-14.68c23.34-16.87,69.01-30.9,98.91-35.18,39.5-5.650,78.93-4.4,117.97,2.81,17.12,3.16,41.1,9.95,42.69,26.07.63,6.32-2.25,12.45-7.6,16.34s-12.32,5.17-19.2,4.1c-79.18-12.25-162.56,2.75-234.21,38.7Z"/>
+<path d="M871.8,490.73c-56.88-25.17-130.39-21.45-189.32-5.37-14.8,4.04-29.59,5.41-36.58-8.01-4.03-7.74-2.64-16.78,3.23-23.23,4.91-5.39,11.34-8.51,18.21-10.81,12.68-4.26,24.640-7.72,38-10.09,46.6-8.27,93.58-8.44,140.16.17,21.22,3.93,40.71,10.22,59.3,20.78,15.79,8.96,30.14,23.44,24.63,41.28-1.84,5.96-7.22,10.61-11.41,12.42-7.12,2.56-13.42,1.6-19.35-1.62l-26.87-15.51Z"/>
+<path d="M666.71,1046.32c-.22,13.17-13.2,19.23-27.74,18.96-15.78-.29-30.5-3.92-45.33-8.97-17.29-5.88-33.4-12.56-49.06-21.88-14.12-8.4-27.26-17.58-38.06-29.9-4.6-5.25-8.87-10.8-10.68-17.37-2.1-7.65.74-15.47,6.34-19.71,6.06-4.59,15.01-4.89,21.83-.17l38.26,26.52c24.34,14.17,50.24,23.52,77.59,30.2,13.51,3.3,27.08,9.19,26.86,22.32Z"/>
+<path d="M741,922.92c-29.64,0-55.22-6.19-76.71-18.58-21.5-12.38-38.02-29.96-49.57-52.74-11.55-22.78-17.32-49.63-17.32-80.56s5.81-57.14,17.42-80.17c11.61-23.03,27.88-41,48.8-53.9,20.92-12.9,45.49-19.35,73.72-19.35,18.22,0,35.45,2.92,51.68,8.76,16.23,5.84,30.61,14.86,43.12,27.05,12.51,12.19,22.36,27.690,29.55,46.49,7.19,18.8,6.69,23.25,6.69,23.25h0c15.84,60.56-38.91,65.2-50.71,65.2h-166.18c-11.8,0-21.37-9.57-21.37-21.37v-4.24c0-11.8,9.57-21.37,21.37-21.37h128.72c15.12,0,25.61-15.33,19.84-29.31-.9-2.19-1.92-4.32-3.040-6.4-5.65-10.46-13.51-18.7-23.58-24.74-10.08-6.03-21.79-9.05-35.13-9.05-14.24,0-26.76,3.43-37.54,10.3-10.78,6.87-19.15,15.85-25.12,26.950-5.97,11.1-9.02,23.26-9.14,36.48v41c0,17.2,3.14,31.92,9.43,44.18,6.29,12.26,15.08,21.62,26.37,28.1,11.29,6.48,24.51,9.72,39.65,9.72,10.14,0,19.83.28,28.090-2.47,11.99-3.99,11.59-3.47,19.11-6.89,10.74-4.88,11.22-5.81,15.22-8.14,7.45-4.35,13.28-15.75,37.55-16.41h0c15.29,1.72,23.960,18.64,16.13,31.89-3.38,5.73-7.34,11.12-11.88,16.16-11.49,12.77-26.150,22.65-43.98,29.64-17.840,6.99-38.24,10.49-61.21,10.490Z"/></g></svg><text x="94.2" y="74.2" font-size="22" font-weight="500" letter-spacing="-0.7" fill="#FAF5E4">earleads</text>
+<text x="64" y="176" font-size="20" fill="#FAF5E4" fill-opacity="0.78">AEO strategy, open-sourced</text>
+<text font-size="58" font-weight="500" letter-spacing="-2.2" fill="#FAF5E4"><tspan x="62" y="248">The AI search brain</tspan><tspan x="62" y="314">to win your category</tspan></text>
+<text font-size="20" fill="#FAF5E4" fill-opacity="0.86"><tspan x="64" y="374">Eight parts, a template and a starter Claude Code</tspan><tspan x="64" y="404">skill each, to get named in AI answers.</tspan></text>
+<text x="64" y="470" font-size="15" fill="#FAF5E4" fill-opacity="0.78">ChatGPT · Perplexity · Claude · Google AI Overviews</text>
+<rect x="64" y="500" width="152" height="36" rx="18" fill="none" stroke="#FAF5E4" stroke-opacity="0.28"/><text x="140.0" y="523.5" text-anchor="middle" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Search Console</text>
+<rect x="226" y="500" width="83" height="36" rx="18" fill="none" stroke="#FAF5E4" stroke-opacity="0.28"/><text x="267.5" y="523.5" text-anchor="middle" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Ahrefs</text>
+<rect x="319" y="500" width="118" height="36" rx="18" fill="none" stroke="#FAF5E4" stroke-opacity="0.28"/><text x="378.0" y="523.5" text-anchor="middle" font-size="15" fill="#FAF5E4" fill-opacity="0.86">DataForSEO</text>
+<rect x="447" y="500" width="66" height="36" rx="18" fill="none" stroke="#FAF5E4" stroke-opacity="0.28"/><text x="480.0" y="523.5" text-anchor="middle" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Peec</text>
+<rect x="523" y="500" width="92" height="36" rx="18" fill="none" stroke="#FAF5E4" stroke-opacity="0.28"/><text x="569.0" y="523.5" text-anchor="middle" font-size="15" fill="#FAF5E4" fill-opacity="0.86">PostHog</text>
+<rect x="625" y="500" width="83" height="36" rx="18" fill="none" stroke="#FAF5E4" stroke-opacity="0.28"/><text x="666.5" y="523.5" text-anchor="middle" font-size="15" fill="#FAF5E4" fill-opacity="0.86">GitHub</text>
+<rect x="772" y="128" width="444" height="384" rx="16" fill="rgb(43,30,26)" fill-opacity="0.62" stroke="#FAF5E4" stroke-opacity="0.16"/>
+<text x="804" y="180" font-size="21" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Named by AI, counted two ways</text>
+<rect x="804" y="198" width="104" height="26" rx="13" fill="none" stroke="#FAF5E4" stroke-opacity="0.3"/><text x="856" y="216" text-anchor="middle" font-size="13" fill="#FAF5E4" fill-opacity="0.78">Sample data</text>
+<text x="804" y="276" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Every question, branded ones included</text><text x="1184" y="276" text-anchor="end" font-size="15" font-weight="500" fill="#FAF5E4">62%</text><rect x="804" y="290" width="380" height="14" rx="7" fill="#FAF5E4" fill-opacity="0.09"/><rect x="804" y="290" width="236" height="14" rx="7" fill="#FAF5E4" fill-opacity="0.78"/>
+<text x="804" y="346" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Unbranded questions only</text><text x="1184" y="346" text-anchor="end" font-size="15" font-weight="500" fill="#FAF5E4">18%</text><rect x="804" y="360" width="380" height="14" rx="7" fill="#FAF5E4" fill-opacity="0.09"/><rect x="804" y="360" width="68" height="14" rx="7" fill="#D9A85E" fill-opacity="1"/>
+<line x1="804" y1="406" x2="1184" y2="406" stroke="#FAF5E4" stroke-opacity="0.16"/>
+<text font-size="15" fill="#FAF5E4" fill-opacity="0.78"><tspan x="804" y="440">A question that names you is won by default.</tspan><tspan x="804" y="464">The second number is the one your work moves,</tspan><tspan x="804" y="488">so it is the headline.</tspan></text>
+<text x="64" y="600" font-size="14" fill="#FAF5E4" fill-opacity="0.56">MIT license · Claude Code · MCP</text>
+</svg>

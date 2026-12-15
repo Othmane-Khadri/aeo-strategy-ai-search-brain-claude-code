@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-label="How the AEO strategy works: tools feed buyer questions, demand data, AI engine reads and citation gaps; a weekly decision picks one change; asset ideas, forum angles and site realignment ship it; next week the engines are read again">
+<defs>
+  <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#25170F"/>
+    <stop offset="0.24" stop-color="#3A2620"/>
+    <stop offset="0.60" stop-color="#8A5E43"/>
+    <stop offset="0.86" stop-color="#3A2620"/>
+    <stop offset="1" stop-color="#25170F"/>
+  </linearGradient>
+  <linearGradient id="flute" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#000" stop-opacity="0.22"/>
+    <stop offset="0.45" stop-color="#fff" stop-opacity="0.06"/>
+    <stop offset="0.6" stop-color="#fff" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#000" stop-opacity="0.22"/>
+  </linearGradient>
+  <pattern id="flutes" width="18" height="760" patternUnits="userSpaceOnUse">
+    <rect width="18" height="760" fill="url(#flute)"/>
+  </pattern>
+  <linearGradient id="vshade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0" stop-color="#1E1411" stop-opacity="0.35"/>
+    <stop offset="0.5" stop-color="#1E1411" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#1E1411" stop-opacity="0.45"/>
+  </linearGradient>
+</defs>
+<rect width="1280" height="760" fill="#3A2620"/>
+<rect width="1280" height="760" fill="url(#g)"/>
+<rect width="1280" height="760" fill="url(#flutes)"/>
+<rect width="1280" height="760" fill="url(#vshade)"/>
+<rect width="1280" height="760" fill="rgb(30,20,17)" fill-opacity="0.22"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#FAF5E4" fill-opacity="0.7"/></marker></defs>
+<text x="56" y="72" font-size="34" font-weight="500" letter-spacing="-1.2" fill="#FAF5E4">How the AI search brain works</text>
+<text x="56" y="106" font-size="17" fill="#FAF5E4" fill-opacity="0.78">Eight parts, one loop. Each part is a folder, a template and a starter skill.</text>
+<text x="56" y="168" font-size="16" font-weight="500" fill="#FAF5E4">Your tools</text>
+<rect x="56" y="186" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="211" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Search Console</text>
+<rect x="56" y="236" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="261" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Ahrefs or SE Ranking</text>
+<rect x="56" y="286" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="311" font-size="15" fill="#FAF5E4" fill-opacity="0.86">DataForSEO</text>
+<rect x="56" y="336" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="361" font-size="15" fill="#FAF5E4" fill-opacity="0.86">AI visibility tracker</text>
+<rect x="56" y="386" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="411" font-size="15" fill="#FAF5E4" fill-opacity="0.86">Sales calls, forums</text>
+<rect x="56" y="436" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="461" font-size="15" fill="#FAF5E4" fill-opacity="0.86">PostHog or GA4</text>
+<rect x="56" y="486" width="224" height="38" rx="10" fill="none" stroke="#FAF5E4" stroke-opacity="0.22"/><text x="74" y="511" font-size="15" fill="#FAF5E4" fill-opacity="0.86">GitHub</text>
+<text x="56" y="566" font-size="14" fill="#FAF5E4" fill-opacity="0.56"><tspan x="56" dy="0">Connected to Claude Code</tspan><tspan x="56" dy="20">through MCP, or as exports</tspan></text>
+<line x1="296" y1="216" x2="296" y2="486" stroke="#FAF5E4" stroke-opacity="0.22"/><line x1="296" y1="236" x2="334" y2="236" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="340" y="176" width="200" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="360" y="210" font-size="15" fill="#FAF5E4" fill-opacity="0.56">1</text><text x="384" y="210" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Buyer questions</text><text x="360" y="240" font-size="14" fill="#FAF5E4" fill-opacity="0.78">40-60 per company,</text><text x="360" y="261" font-size="14" fill="#FAF5E4" fill-opacity="0.78">evidence on each</text>
+<line x1="543" y1="236" x2="565" y2="236" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="568" y="176" width="200" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="588" y="210" font-size="15" fill="#FAF5E4" fill-opacity="0.56">2</text><text x="612" y="210" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Demand data</text><text x="588" y="240" font-size="14" fill="#FAF5E4" fill-opacity="0.78">Search, ads, calls,</text><text x="588" y="261" font-size="14" fill="#FAF5E4" fill-opacity="0.78">forums, the web</text>
+<line x1="771" y1="236" x2="793" y2="236" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="796" y="176" width="200" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="816" y="210" font-size="15" fill="#FAF5E4" fill-opacity="0.56">3</text><text x="840" y="210" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">AI engines</text><text x="816" y="240" font-size="14" fill="#FAF5E4" fill-opacity="0.78">Every question,</text><text x="816" y="261" font-size="14" fill="#FAF5E4" fill-opacity="0.78">every day</text>
+<line x1="999" y1="236" x2="1021" y2="236" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="1024" y="176" width="200" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="1044" y="210" font-size="15" fill="#FAF5E4" fill-opacity="0.56">4</text><text x="1068" y="210" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Citations</text><text x="1044" y="240" font-size="14" fill="#FAF5E4" fill-opacity="0.78">Who wins, what is cited,</text><text x="1044" y="261" font-size="14" fill="#FAF5E4" fill-opacity="0.78">one cause per loss</text>
+<line x1="1124.0" y1="300" x2="1124.0" y2="356" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="340" y="360" width="884" height="90" rx="14" fill="#D9A85E" fill-opacity="0.14" stroke="#D9A85E" stroke-opacity="1" stroke-width="1.5"/><text x="360" y="394" font-size="15" fill="#D9A85E" fill-opacity="1">5</text><text x="384" y="394" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Weekly decision</text><text x="360" y="424" font-size="14" fill="#FAF5E4" fill-opacity="0.78">Did last week's change work against the questions you did not touch? Then one change per lost question.</text><text x="360" y="445" font-size="14" fill="#FAF5E4" fill-opacity="0.78"></text>
+<rect x="340.0" y="530" width="276.0" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="360.0" y="564" font-size="15" fill="#FAF5E4" fill-opacity="0.56">6</text><text x="384.0" y="564" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Asset ideas</text><text x="360.0" y="594" font-size="14" fill="#FAF5E4" fill-opacity="0.78">Pages AI has a reason to cite:</text><text x="360.0" y="615" font-size="14" fill="#FAF5E4" fill-opacity="0.78">data, tools, proof, comparisons</text>
+<line x1="478" y1="454" x2="478" y2="526" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="644.0" y="530" width="276.0" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="664.0" y="564" font-size="15" fill="#FAF5E4" fill-opacity="0.56">7</text><text x="688.0" y="564" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Forum angles</text><text x="664.0" y="594" font-size="14" fill="#FAF5E4" fill-opacity="0.78">2-3 angles per question, only in</text><text x="664.0" y="615" font-size="14" fill="#FAF5E4" fill-opacity="0.78">communities AI already cites</text>
+<line x1="782" y1="454" x2="782" y2="526" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<rect x="948.0" y="530" width="276.0" height="120" rx="14" fill="rgb(43,30,26)" fill-opacity="0.35" stroke="#FAF5E4" stroke-opacity="0.18" stroke-width="1"/><text x="968.0" y="564" font-size="15" fill="#FAF5E4" fill-opacity="0.56">8</text><text x="992.0" y="564" font-size="19" font-weight="500" letter-spacing="-0.4" fill="#FAF5E4">Site realignment</text><text x="968.0" y="594" font-size="14" fill="#FAF5E4" fill-opacity="0.78">robots.txt, llms.txt, schema,</text><text x="968.0" y="615" font-size="14" fill="#FAF5E4" fill-opacity="0.78">titles, positioning</text>
+<line x1="1086" y1="454" x2="1086" y2="526" stroke="#FAF5E4" stroke-opacity="0.7" marker-end="url(#ah)"/>
+<path d="M1227,590 H1250 V154 H896 V172" fill="none" stroke="#FAF5E4" stroke-opacity="0.55" stroke-dasharray="5 5" marker-end="url(#ah)"/>
+<defs><marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D9A85E"/></marker></defs>
+<text x="910" y="146" font-size="14" fill="#FAF5E4" fill-opacity="0.78">Next week, read the engines again</text>
+<text x="340" y="724" font-size="14" fill="#FAF5E4" fill-opacity="0.56">Every number comes from a tool call in the same run. Nothing ships without a person.</text>
+</svg>
