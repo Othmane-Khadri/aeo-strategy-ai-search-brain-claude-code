@@ -7,6 +7,7 @@ This repo is a system for getting one company named in AI answers (ChatGPT, Perp
 - Templates live in the numbered folders. Never edit them.
 - Each run copies the template it needs into `work/<company-slug>/` and fills the copy. `work/` is in `.gitignore`, so your data never ships if you fork this repo.
 - Each part reads the output of the part before it from `work/<company-slug>/`. If that file is missing, stop and say which skill makes it.
+- `ai-search-brain` (start here) writes three files every part reads: `company.md` (the company, asked once), `connectors.md` (which tools are connected and the route each part takes) and `state.md` (which parts are done, with their decisions). If `company.md` exists, never ask for the company again.
 
 ## Tool map
 
@@ -38,11 +39,13 @@ Setup for each one: `connectors/README.md`.
 8. **Forums and online communities:** only the ones AI already cites on the question, no pitch, no link in the post, written like someone who has been there.
 9. **Missing data stops the run.** Say what is missing and which connector or file would give it. Never fill the gap with a guess.
 10. **End on a decision.** Every run ends with what the person should decide or do next, in one to three lines.
+11. **Use what is connected.** Read `work/<slug>/connectors.md` before you pick a route. Take the first choice in the tool map that is connected, else its fallback. Say in the output which route you used, and name the one connector that would make the part better.
 
 ## Skills
 
 | Part | Skill | Reads | Writes |
 |---|---|---|---|
+| Start | `ai-search-brain` | the user's answers, the connected tools, `state.md` | `work/<slug>/company.md`, `connectors.md`, `state.md` |
 | 1 | `buyer-questions` | the company's site, then the demand file from part 2 | `work/<slug>/question-sheet.csv` |
 | 2 | `demand-data` | Search Console, Ahrefs or SE Ranking, sales notes, forums | `work/<slug>/demand-sources.csv` |
 | 3 | `ai-engine-read` | the question sheet, the tracker | `work/<slug>/answer-log.csv` |

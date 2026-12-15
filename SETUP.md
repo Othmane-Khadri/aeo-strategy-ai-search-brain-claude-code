@@ -36,8 +36,11 @@ Pick each server and choose Authenticate. Step-by-step per tool, and what each o
 
 Say the phrase in Claude Code. The skill loads on its own.
 
+Start with the first line. It sets up the company, checks your tools and runs the parts below in order with you. Each part also runs on its own.
+
 | Part | Say | Skill |
 |---|---|---|
+| Start | "start the AI search brain for {company}" | `ai-search-brain` |
 | 1 | "draft the buyer questions for {company}" | `buyer-questions` |
 | 2 | "pull the demand data for {company}" | `demand-data` |
 | 3 | "read the AI answers for {company}" | `ai-engine-read` |
@@ -48,6 +51,10 @@ Say the phrase in Claude Code. The skill loads on its own.
 | 8 | "check the site realignment for {company}" | `site-realignment` |
 
 A good first week: 1, 2, back to 1 to cut, 3, 4, 8. Then 5 every week, with 6 and 7 as the gaps call for them.
+
+**Keep it running.** Part 3 reads every question every day and part 5 decides once a week. `ai-search-brain` offers to schedule both after the first week, with Claude Code's `/schedule` or a cron job such as `claude -p "read the AI answers for {company}"` run from this folder. "What's next for {company}" picks up where you left off.
+
+**Connected a new tool?** Say "check my connectors for {company}". The routes in `work/<company>/connectors.md` update, and every part uses the new tool from then on.
 
 **If a phrase does not load the skill,** call it by name: `/buyer-questions`, `/demand-data`, and so on. Or say "use the buyer-questions skill".
 

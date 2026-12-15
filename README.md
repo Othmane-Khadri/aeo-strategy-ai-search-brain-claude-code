@@ -44,7 +44,7 @@ cp connectors/.mcp.json.example .mcp.json   # keep only the tools you have
 claude
 ```
 
-Then, in Claude Code: `/mcp` to sign in to each tool, and say **"draft the buyer questions for {your company}"**. Each skill ends by telling you what to decide and which part to run next. Full setup: [SETUP.md](SETUP.md).
+Then, in Claude Code: `/mcp` to sign in to each tool, and say **"start the AI search brain for {your company}"**. It asks about your company once, checks which of your tools are connected and picks the route for each part from them, then runs the eight parts in order with you, stopping at each decision. After the first week it offers to schedule the daily AI answer read and the weekly decision. Each part also runs on its own by its phrase. Full setup: [SETUP.md](SETUP.md).
 
 Your filled sheets go to `work/<company>/`, which is in `.gitignore`.
 
@@ -71,7 +71,7 @@ Every part has a fallback: a CSV export, a pasted answer, a manual Google search
 7-forum-angles/      2-3 angles per question; only in the communities AI already cites
 8-site-realignment/  llms.txt, robots.txt, schema, meta titles; positioning rewritten so AI describes you right
 connectors/          Google Search Console MCP, Ahrefs, DataForSEO, an AI visibility tracker (e.g. Peec), SE Ranking + live Google ads, PostHog or GA4, GitHub
-.claude/skills/      the eight starter skills
+.claude/skills/      ai-search-brain (start here) and the eight starter skills
 CLAUDE.md            rules every skill follows (AEO best practices, written as rules)
 ```
 
