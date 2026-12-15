@@ -26,7 +26,7 @@ The skills name the tools we use, but none of the eight parts depends on one ven
 | Capability | Used by | Today | Fallback |
 |---|---|---|---|
 | Visits and signups by referrer | `weekly-decision` | PostHog, GA4 | Analytics export |
-| Read the site's code | `site-realignment` | GitHub | WebFetch the live pages |
+| Read the site's code | `site-realignment` | GitHub | `curl -sL` the live pages (WebFetch drops titles, meta tags and JSON-LD) |
 | Index status of a URL | `site-realignment` | Search Console | Mark "not checked" |
 
 Common alternatives people use in these slots include Semrush, Similarweb, Moz, Plausible, Matomo, GitLab and other AI visibility trackers. Check what each one exposes before you remap: a tool can have the data in its app and not in its API or MCP server.

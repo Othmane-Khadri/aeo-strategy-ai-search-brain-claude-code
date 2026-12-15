@@ -66,4 +66,5 @@ Each skill copies the blank template from its folder into `work/<company>/` and 
 | DataForSEO rejects the login | Use the API login and password from the DataForSEO dashboard, not your website password |
 | A skill stops with "missing file" | It needs the output of an earlier part. It names the skill to run first |
 | A skill stops with "not connected" | Connect that tool, or use the fallback it names (an export, a paste) |
+| A web search fails with "domains are not accessible to our user agent" | Some large forums refuse Claude Code's web tools. Search with the forum's name in the query instead of a domain filter, and paste a thread's text when it will not open |
 | The tracker and the question sheet disagree | `ai-engine-read` lists the differences. Fix them in the tracker yourself: adding questions there can cost credits |

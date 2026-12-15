@@ -14,7 +14,7 @@ Checked against each vendor's docs on 15 Dec 2026. MCP setups change often: if a
 | An AI visibility tracker (for example Peec) | 3, 4, 7 | Every question asked on every engine on a schedule, with brands named and pages cited | Ask the engines yourself and paste answers into the answer log |
 | SE Ranking + live Google ads | 2 | The keywords competitors buy ads on, then a live check that the ad still runs | DataForSEO for both, or search the keyword yourself and note the ads |
 | PostHog or GA4 | 5 | Visits and signups that came from AI engines | An analytics export, or write "not connected" in the weekly log |
-| GitHub | 8 | Reading the site's code, and draft fixes for a person to review | WebFetch on the live pages, and fixes as a task list |
+| GitHub | 8 | Reading the site's code, and draft fixes for a person to review | `curl -sL` on the live pages, and fixes as a task list |
 
 The skills also use Claude Code's built-in WebSearch and WebFetch. Nothing to set up.
 

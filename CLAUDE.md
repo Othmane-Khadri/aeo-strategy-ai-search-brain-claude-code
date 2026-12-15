@@ -20,7 +20,9 @@ Server names below match `connectors/.mcp.json.example`. Rename them there and h
 | What each AI engine answers, and which pages it cites | An AI visibility tracker such as Peec (`mcp__peec__*`) | DataForSEO's AI answer endpoints if your plan has them, or answers pasted by hand into the answer log |
 | Pages, forums, reviews, competitors' sites | Claude Code's built-in WebSearch and WebFetch | Paste the page text |
 | Visits, signups, what came from AI | PostHog (`mcp__posthog__*`) or GA4 (`mcp__analytics__*`) | An analytics export |
-| The site's code (robots.txt, llms.txt, schema, titles) | GitHub (`mcp__github__*`) or the local repo | WebFetch on the live pages |
+| The site's code (robots.txt, llms.txt, schema, titles) | GitHub (`mcp__github__*`) or the local repo | `curl -sL` on the live pages. WebFetch drops the `<head>` (titles, meta tags, JSON-LD) |
+
+Some large forums refuse Claude Code's web tools. A WebSearch that names one of them in `allowed_domains` fails with "domains are not accessible to our user agent". Put the forum's name in the query text instead, never in the domain filter, and when a thread will not open, ask the user to paste its text.
 
 Setup for each one: `connectors/README.md`.
 
