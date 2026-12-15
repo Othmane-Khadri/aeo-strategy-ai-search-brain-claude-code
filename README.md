@@ -62,15 +62,15 @@ Every part has a fallback: a CSV export, a pasted answer, a manual Google search
 ## Layout
 
 ```
-1-buyer-questions/   40-60 real questions per company; branded, comparison, solution-aware, problem-aware
+1-buyer-questions/   40-60 real questions per company; branded, comparison, solution-aware, problem-aware; kept only if buyers type it and AI cites sources on it
 2-demand-data/       Search Console, Ahrefs, sales calls; competitors, forums, web research
 3-ai-engines/        ChatGPT, Perplexity, Claude, AI Overviews; every question, every day
-4-citations/         questions won and where competitors show up instead; why each lost question is lost
+4-citations/         questions won and where competitors show up instead; why each lost question is lost; backlinks on the pages AI already cites
 5-weekly-decisions/  did last week's change work; what to change next week to win AI answers
-6-asset-ideas/       6 families: data, tools, proof, reference, community, media
+6-asset-ideas/       6 families: data, tools, proof, reference, community, media; comparison pages, data pages, weekly articles
 7-forum-angles/      2-3 angles per question; only in the communities AI already cites
-8-site-realignment/  llms.txt, robots.txt, schema, meta titles; positioning so AI describes you right
-connectors/          Search Console, Ahrefs, DataForSEO, Peec, SE Ranking, PostHog or GA4, GitHub
+8-site-realignment/  llms.txt, robots.txt, schema, meta titles; positioning rewritten so AI describes you right
+connectors/          Google Search Console MCP, Ahrefs, DataForSEO, an AI visibility tracker (e.g. Peec), SE Ranking + live Google ads, PostHog or GA4, GitHub
 .claude/skills/      the eight starter skills
 CLAUDE.md            rules every skill follows (AEO best practices, written as rules)
 ```

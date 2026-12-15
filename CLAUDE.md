@@ -10,7 +10,7 @@ This repo is a system for getting one company named in AI answers (ChatGPT, Perp
 
 ## Tool map
 
-Server names below match `connectors/.mcp.json.example`. Rename them there and here together.
+Server names below match `connectors/.mcp.json.example`. Rename them there and here together. A tool connected through claude.ai instead shows up as `mcp__claude_ai_<Vendor>__*`: same job, use it the same way.
 
 | Job | First choice | Fallback |
 |---|---|---|
